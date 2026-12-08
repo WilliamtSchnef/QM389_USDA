@@ -1,0 +1,324 @@
+{
+  "target": "engagement rate >= 0.5",
+  "train_base_rate": 0.628,
+  "validation": {
+    "split": "train Sep 2025-May 2026, test Jun-Sep 2026",
+    "n_train_rows": 19707,
+    "n_test_rows": 7119,
+    "gradient_boosting": {
+      "auc": 0.936,
+      "accuracy": 0.9,
+      "balanced_accuracy": 0.821
+    },
+    "logistic_regression": {
+      "auc": 0.876,
+      "accuracy": 0.885,
+      "balanced_accuracy": 0.749
+    },
+    "majority_class_accuracy": 0.809,
+    "cv5_auc_mean": 0.805,
+    "cv5_auc_sd": 0.006
+  },
+  "drivers": [
+    {
+      "feature": "page",
+      "label": "Page visited",
+      "importance": 0.1375,
+      "sd": 0.0046
+    },
+    {
+      "feature": "returning_share",
+      "label": "Share of returning visitors",
+      "importance": 0.1212,
+      "sd": 0.0039
+    },
+    {
+      "feature": "geo_group",
+      "label": "Visitor geography",
+      "importance": 0.046,
+      "sd": 0.002
+    },
+    {
+      "feature": "log_sessions",
+      "label": "Traffic volume (spike days)",
+      "importance": 0.0348,
+      "sd": 0.0023
+    },
+    {
+      "feature": "device",
+      "label": "Device type",
+      "importance": 0.0147,
+      "sd": 0.0015
+    },
+    {
+      "feature": "sessions_per_user",
+      "label": "Repeat sessions per user",
+      "importance": 0.0101,
+      "sd": 0.0011
+    },
+    {
+      "feature": "weekday",
+      "label": "Day of week",
+      "importance": 0.0015,
+      "sd": 0.0007
+    },
+    {
+      "feature": "month",
+      "label": "Month / season",
+      "importance": 0.0007,
+      "sd": 0.0004
+    },
+    {
+      "feature": "datacenter_country",
+      "label": "From a data-centre hub country",
+      "importance": 0.0007,
+      "sd": 0.0002
+    },
+    {
+      "feature": "is_weekend",
+      "label": "Weekend vs weekday",
+      "importance": -0.0001,
+      "sd": 0.0
+    }
+  ],
+  "logit_odds_ratios": [
+    {
+      "term": "page_Radio",
+      "odds_ratio": 0.06
+    },
+    {
+      "term": "page_Product of USA",
+      "odds_ratio": 0.129
+    },
+    {
+      "term": "geo_group_United States",
+      "odds_ratio": 7.273
+    },
+    {
+      "term": "page_Loans & Grants",
+      "odds_ratio": 2.48
+    },
+    {
+      "term": "page_Press Releases",
+      "odds_ratio": 0.404
+    },
+    {
+      "term": "returning_share",
+      "odds_ratio": 2.417
+    },
+    {
+      "term": "device_tablet",
+      "odds_ratio": 0.536
+    },
+    {
+      "term": "geo_group_US territories",
+      "odds_ratio": 0.603
+    },
+    {
+      "term": "log_sessions",
+      "odds_ratio": 0.634
+    },
+    {
+      "term": "sessions_per_user",
+      "odds_ratio": 0.763
+    },
+    {
+      "term": "device_mobile",
+      "odds_ratio": 0.775
+    },
+    {
+      "term": "weekday_Sunday",
+      "odds_ratio": 1.284
+    },
+    {
+      "term": "weekday_Tuesday",
+      "odds_ratio": 1.265
+    },
+    {
+      "term": "geo_group_Rest of world",
+      "odds_ratio": 0.804
+    },
+    {
+      "term": "weekday_Monday",
+      "odds_ratio": 1.223
+    },
+    {
+      "term": "is_weekend",
+      "odds_ratio": 0.821
+    },
+    {
+      "term": "datacenter_country",
+      "odds_ratio": 0.83
+    },
+    {
+      "term": "weekday_Wednesday",
+      "odds_ratio": 1.191
+    },
+    {
+      "term": "weekday_Thursday",
+      "odds_ratio": 1.15
+    },
+    {
+      "term": "page_Veterans",
+      "odds_ratio": 0.882
+    },
+    {
+      "term": "geo_group_Other English-speaking",
+      "odds_ratio": 0.885
+    },
+    {
+      "term": "month",
+      "odds_ratio": 0.926
+    },
+    {
+      "term": "weekday_Saturday",
+      "odds_ratio": 0.936
+    },
+    {
+      "term": "device_smart tv",
+      "odds_ratio": 1.013
+    }
+  ],
+  "effects": {
+    "page": [
+      {
+        "page": "Homepage",
+        "sessions": 5331188.0,
+        "engagement_rate": 0.586,
+        "p_well_served": 0.692
+      },
+      {
+        "page": "Loans & Grants",
+        "sessions": 373650.0,
+        "engagement_rate": 0.756,
+        "p_well_served": 0.981
+      },
+      {
+        "page": "Press Releases",
+        "sessions": 361573.0,
+        "engagement_rate": 0.585,
+        "p_well_served": 0.756
+      },
+      {
+        "page": "Product of USA",
+        "sessions": 21158.0,
+        "engagement_rate": 0.525,
+        "p_well_served": 0.549
+      },
+      {
+        "page": "Radio",
+        "sessions": 604484.0,
+        "engagement_rate": 0.281,
+        "p_well_served": 0.1
+      },
+      {
+        "page": "Veterans",
+        "sessions": 10138.0,
+        "engagement_rate": 0.644,
+        "p_well_served": 0.869
+      }
+    ],
+    "device": [
+      {
+        "device": "desktop",
+        "sessions": 3780976.0,
+        "engagement_rate": 0.592,
+        "p_well_served": 0.738
+      },
+      {
+        "device": "mobile",
+        "sessions": 2873811.0,
+        "engagement_rate": 0.534,
+        "p_well_served": 0.55
+      },
+      {
+        "device": "smart tv",
+        "sessions": 238.0,
+        "engagement_rate": 0.765,
+        "p_well_served": 0.737
+      },
+      {
+        "device": "tablet",
+        "sessions": 47166.0,
+        "engagement_rate": 0.708,
+        "p_well_served": 0.847
+      }
+    ],
+    "geo_group": [
+      {
+        "geo_group": "Data-centre hubs",
+        "sessions": 345118.0,
+        "engagement_rate": 0.302,
+        "p_well_served": 0.163
+      },
+      {
+        "geo_group": "Other English-speaking",
+        "sessions": 120478.0,
+        "engagement_rate": 0.535,
+        "p_well_served": 0.589
+      },
+      {
+        "geo_group": "Rest of world",
+        "sessions": 566304.0,
+        "engagement_rate": 0.545,
+        "p_well_served": 0.555
+      },
+      {
+        "geo_group": "US territories",
+        "sessions": 27299.0,
+        "engagement_rate": 0.593,
+        "p_well_served": 0.65
+      },
+      {
+        "geo_group": "United States",
+        "sessions": 5642992.0,
+        "engagement_rate": 0.587,
+        "p_well_served": 0.7
+      }
+    ],
+    "weekday": [
+      {
+        "weekday": "Friday",
+        "sessions": 1040807.0,
+        "engagement_rate": 0.558,
+        "p_well_served": 0.593
+      },
+      {
+        "weekday": "Monday",
+        "sessions": 1053819.0,
+        "engagement_rate": 0.598,
+        "p_well_served": 0.773
+      },
+      {
+        "weekday": "Saturday",
+        "sessions": 512840.0,
+        "engagement_rate": 0.502,
+        "p_well_served": 0.48
+      },
+      {
+        "weekday": "Sunday",
+        "sessions": 548638.0,
+        "engagement_rate": 0.543,
+        "p_well_served": 0.612
+      },
+      {
+        "weekday": "Thursday",
+        "sessions": 1376449.0,
+        "engagement_rate": 0.557,
+        "p_well_served": 0.544
+      },
+      {
+        "weekday": "Tuesday",
+        "sessions": 1064100.0,
+        "engagement_rate": 0.593,
+        "p_well_served": 0.784
+      },
+      {
+        "weekday": "Wednesday",
+        "sessions": 1105538.0,
+        "engagement_rate": 0.581,
+        "p_well_served": 0.735
+      }
+    ]
+  }
+}
